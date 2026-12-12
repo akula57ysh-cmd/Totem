@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "totemoptimization",
+  "version": "1.0.0",
+  "name": "TotemOptimization",
+  "description": "Puts a totem back into the offhand after a short delay.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.totemoptimization.TotemOptimizationClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.4",
+    "fabric-api": "*"
+  }
+}
