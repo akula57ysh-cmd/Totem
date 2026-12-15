@@ -3,7 +3,7 @@
   "id": "totemoptimization",
   "version": "1.0.0",
   "name": "TotemOptimization",
-  "description": "Puts a totem back into the offhand after a short delay.",
+  "description": "Totem Optimization.Mini Totem",
   "environment": "client",
   "entrypoints": {
     "client": ["com.example.totemoptimization.TotemOptimizationClient"]
